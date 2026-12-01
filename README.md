@@ -1,4 +1,4 @@
-<img src="https://media.discordapp.net/attachments/1536814066297737257/1573287676398800917/image.png?ex=6b0175d4&is=6b002454&hm=e5cfcadb80994127460df838d65c7f0146cddac2c057e1bc46ca72600ba1f10e&format=webp&quality=lossless&width=1536&height=384">
+<img src="https://cdn.discordapp.com/attachments/1536814066297737257/1573287676398800917/image.png?ex=6b0ff654&is=6b0ea4d4&hm=b3c85876d09b11e4b49752c85ef2e820e8247bb6f735bfac0c586c58ee150731&">
 
 # Hellow , moi c'est Wyatt 👋
 
