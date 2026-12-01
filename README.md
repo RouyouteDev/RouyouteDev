@@ -1,6 +1,6 @@
 <img src="https://cdn.discordapp.com/attachments/1536814066297737257/1573287676398800917/image.png?ex=6b0ff654&is=6b0ea4d4&hm=b3c85876d09b11e4b49752c85ef2e820e8247bb6f735bfac0c586c58ee150731&">
 
-# Hellow , moi c'est Wyatt 👋
+# Hello, moi c'est Wyatt 👋
 
 🎓 **Étudiant en Bachelor Chef de projet en Développement et Data (1ère année) à [La Manu](https://lamanu.fr/) (Campus d'Amiens)**  
 💻 Passionné par le développement informatique, l'automatisation en Python et les technologies web.
@@ -22,13 +22,12 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Batch](https://img.shields.io/badge/Batch-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Batch](https://img.shields.io/badge/Batch-0078D6?style=for-the-badge)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-
 
 **Environnement & Outils :**  
 
@@ -38,7 +37,6 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26?style=for-the-badge&logo=adobe&logoColor=white)
-
 
 ---
 
@@ -56,11 +54,11 @@
 
 | Projet | Description | Stack |
 | :--- | :--- | :--- |
-| **[Casino](https://github.com/Alex-Magnier/Casino)** | Casino sous forme de site web. Je me suis chargé de toute la partie Backend | `Python` `HTML` `CSS` |
+| **[Casino](https://github.com/Alex-Magnier/Casino)** | Casino sous forme de site web. Je me suis chargé de toute la partie Backend. | `Python` `HTML` `CSS` |
 
 ---
 
+### 📬 Me contacter
 
-### Me Contacter 
-Email : grenier.wyatt@gmail.com
---- 
+- **Email :** [grenier.wyatt@gmail.com](mailto:grenier.wyatt@gmail.com)
+- **Portfolio :** [rouyoutedev.github.io/PORTFOLIO](https://rouyoutedev.github.io/PORTFOLIO/)
