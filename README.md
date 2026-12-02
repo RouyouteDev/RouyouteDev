@@ -61,4 +61,5 @@
 ### 📬 Me contacter
 
 - **Email :** [grenier.wyatt@gmail.com](mailto:grenier.wyatt@gmail.com)
+- **Discord :** [Profil Discord](https://discord.com/users/1044648301619843192)
 - **Portfolio :** [rouyoutedev.github.io/PORTFOLIO](https://rouyoutedev.github.io/PORTFOLIO/)
